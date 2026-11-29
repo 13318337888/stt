@@ -1,5 +1,5 @@
 #include <stdio.h>
 int main(){
-    printf("ys");
+    printf("y55555s");
     return 0;
 }
